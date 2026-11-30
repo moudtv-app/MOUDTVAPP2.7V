@@ -2,23 +2,16 @@
   "app": "MOUD TV",
   "version": "11.1 Ultimate",
   "source": "bein_redperch",
-  "updatedAt": "2026-11-29T06:24:46.578452+00:00",
+  "updatedAt": "2026-11-30T07:06:04.453386+00:00",
   "channels": {
     "beIN SPORTS 1": {
-      "id": "beinsport1_4K",
+      "id": "beinsport1_HD",
       "name": "beIN SPORTS 1",
       "logo": "https://i.ibb.co/Z9j8xcc/1746540952466.png",
       "category": "-Oy71oID8jDKWM314zRb",
       "live": true,
       "streamType": "m3u8",
       "servers": [
-        {
-          "url": "https://redperch.space/dramacardinalv2.php?id=beinsport1_4K|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
-          "headers": {
-            "User-Agent": "Rplayerv2.0.16",
-            "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
-          }
-        },
         {
           "url": "https://redperch.space/dramacardinalv2.php?id=beinsport1_HD|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
           "headers": {
@@ -36,20 +29,13 @@
       ]
     },
     "beIN SPORTS 2": {
-      "id": "beinsport2_4K",
+      "id": "beinsport2_HD",
       "name": "beIN SPORTS 2",
       "logo": "https://i.ibb.co/Z9j8xcc/1746540952466.png",
       "category": "-Oy71oID8jDKWM314zRb",
       "live": true,
       "streamType": "m3u8",
       "servers": [
-        {
-          "url": "https://redperch.space/dramacardinalv2.php?id=beinsport2_4K|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
-          "headers": {
-            "User-Agent": "Rplayerv2.0.16",
-            "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
-          }
-        },
         {
           "url": "https://redperch.space/dramacardinalv2.php?id=beinsport2_HD|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
           "headers": {
@@ -67,20 +53,13 @@
       ]
     },
     "beIN SPORTS 3": {
-      "id": "beinsport3_4K",
+      "id": "beinsport3_HD",
       "name": "beIN SPORTS 3",
       "logo": "https://i.ibb.co/Z9j8xcc/1746540952466.png",
       "category": "-Oy71oID8jDKWM314zRb",
       "live": true,
       "streamType": "m3u8",
       "servers": [
-        {
-          "url": "https://redperch.space/dramacardinalv2.php?id=beinsport3_4K|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
-          "headers": {
-            "User-Agent": "Rplayerv2.0.16",
-            "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
-          }
-        },
         {
           "url": "https://redperch.space/dramacardinalv2.php?id=beinsport3_HD|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
           "headers": {
@@ -98,20 +77,13 @@
       ]
     },
     "beIN SPORTS 4": {
-      "id": "beinsport4_4K",
+      "id": "beinsport4_HD",
       "name": "beIN SPORTS 4",
       "logo": "https://i.ibb.co/Z9j8xcc/1746540952466.png",
       "category": "-Oy71oID8jDKWM314zRb",
       "live": true,
       "streamType": "m3u8",
       "servers": [
-        {
-          "url": "https://redperch.space/dramacardinalv2.php?id=beinsport4_4K|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
-          "headers": {
-            "User-Agent": "Rplayerv2.0.16",
-            "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
-          }
-        },
         {
           "url": "https://redperch.space/dramacardinalv2.php?id=beinsport4_HD|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
           "headers": {
@@ -129,20 +101,13 @@
       ]
     },
     "beIN SPORTS 5": {
-      "id": "beinsport5_4K",
+      "id": "beinsport5_HD",
       "name": "beIN SPORTS 5",
       "logo": "https://i.ibb.co/Z9j8xcc/1746540952466.png",
       "category": "-Oy71oID8jDKWM314zRb",
       "live": true,
       "streamType": "m3u8",
       "servers": [
-        {
-          "url": "https://redperch.space/dramacardinalv2.php?id=beinsport5_4K|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
-          "headers": {
-            "User-Agent": "Rplayerv2.0.16",
-            "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
-          }
-        },
         {
           "url": "https://redperch.space/dramacardinalv2.php?id=beinsport5_HD|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
           "headers": {
@@ -160,20 +125,13 @@
       ]
     },
     "beIN SPORTS 6": {
-      "id": "beinsport6_4K",
+      "id": "beinsport6_HD",
       "name": "beIN SPORTS 6",
       "logo": "https://i.ibb.co/Z9j8xcc/1746540952466.png",
       "category": "-Oy71oID8jDKWM314zRb",
       "live": true,
       "streamType": "m3u8",
       "servers": [
-        {
-          "url": "https://redperch.space/dramacardinalv2.php?id=beinsport6_4K|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
-          "headers": {
-            "User-Agent": "Rplayerv2.0.16",
-            "Cookie": "rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606"
-          }
-        },
         {
           "url": "https://redperch.space/dramacardinalv2.php?id=beinsport6_HD|User-Agent=Rplayerv2.0.16&Cookie=rplayer_access=1d442accd87af8a69978d18e1r65ca559683678661313c722667ce79dd905606",
           "headers": {
