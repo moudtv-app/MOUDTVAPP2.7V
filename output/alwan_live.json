@@ -2,7 +2,7 @@
   "app": "MOUD TV",
   "version": "11.1 Ultimate",
   "source": "alwan_live",
-  "updatedAt": "2026-12-26T14:47:12.639738+00:00",
+  "updatedAt": "2026-12-26T19:58:58.158608+00:00",
   "channels": {
     "ALWAN SPORT 1": {
       "id": "becardinal1",
@@ -13,7 +13,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5068/index.mpd?hdnts=exp%3D1798310820~hmac%3D91c27753cdf6781460a33073c95bd1581ed3831e114f38712707e6a245606849",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5068/index.mpd?hdnts=exp%3D1798329526~hmac%3Dcf87340e04bab0df024d4c27f1e2772ed1d6e550521e87f2f4fdd126a4135a6b",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -29,7 +29,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5069/index.mpd?hdnts=exp%3D1798310821~hmac%3D57d30e7886fd26086cdd84c4ea6ba7ddf0b1956240b2dcc051159e4e649e29b1",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5069/index.mpd?hdnts=exp%3D1798329528~hmac%3D5a9036d1eb42528b3fb1fcdb6761b8425d7e6643c3efe9277c0c826b69ea9cd2",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -45,7 +45,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5070/index.mpd?hdnts=exp%3D1798310823~hmac%3D1b8492fa1ff8f4d4dbbf36ec60468e065c39628a57e48bcc1c33faa60abef2f3",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5070/index.mpd?hdnts=exp%3D1798329529~hmac%3D8e8b75ba257379593b15fdafa0d923a77e52c24074b8dcb1ce05d42213b1d201",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -61,7 +61,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5071/index.mpd?hdnts=exp%3D1798310825~hmac%3D8d34a1236b0c6524ddd817f5879761578b9e76966535d27d1ee01fc042934885",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5071/index.mpd?hdnts=exp%3D1798329530~hmac%3D13dc64e7636c9831c9487da938675706ea76377310d62e28764eefe68ee9e645",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -77,7 +77,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5072/index.mpd?hdnts=exp%3D1798310826~hmac%3D9b3ed4a32a9e06ed41bc57cb411ef752be4a61869247e7e82685ab1b9c015fd3",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5072/index.mpd?hdnts=exp%3D1798329532~hmac%3D64937c1f7f18c99e1feb4b0e0be6b0b02b2ea710b532faf7963f5be2554680ca",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -93,7 +93,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5073/index.mpd?hdnts=exp%3D1798310827~hmac%3D42d1ef8e6344e88477d5988dda928319c73da61f6c0107deb01df52ef93832cf",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5073/index.mpd?hdnts=exp%3D1798329533~hmac%3D45b9a098fb8f714e034060bef829e1df30cccd12519afb5cb7ae4d51d2d5e5be",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -109,7 +109,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5074/index.mpd?hdnts=exp%3D1798310829~hmac%3D41341ecea46dc132c44831102560f068698dbfd3ef01f3117382bc453b193cf5",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5074/index.mpd?hdnts=exp%3D1798329534~hmac%3D18e0e11cb0f1075e63b45c05c5cd0d575a97b614099627f35e66888f88a74874",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -125,7 +125,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5101/index.mpd?hdnts=exp%3D1798310830~hmac%3D3af892028692af0cd8caf0a853cf8cef5e1df7138d9f91e49b5d14b404bd0d1c",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5101/index.mpd?hdnts=exp%3D1798329535~hmac%3D69100d0c5fe1fbfd0d94914cf6ea86ea4f4d4e3b63b920d6d08a8a85912e34d8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
@@ -141,7 +141,7 @@
       "streamType": "m3u8",
       "servers": [
         {
-          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5102/index.mpd?hdnts=exp%3D1798310831~hmac%3Dfc159087830e08a47466124ccc1d223b56c99b56b308e2a211ef0ec76f818928",
+          "url": "https://reezn-live-prod.boyscardinalhair.workers.dev/5102/index.mpd?hdnts=exp%3D1798329537~hmac%3D479f860c0df0397cdb823934cb3fa7a4c6140f79de8c36bc2cd18ae02cd19110",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
           }
