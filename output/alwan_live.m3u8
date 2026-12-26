@@ -1,28 +1,28 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="ALWAN SPORT 1" tvg-logo="https://i.ibb.co/xSY5mrj5/1761851652531-1.jpg",ALWAN SPORT 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5068/index.mpd?hdnts=exp%3D1798276117~hmac%3De56a63fffb01ab504b9f8c1f65cece8af7aca1a433b843c67a1db89bc94c344a
+https://reezn-live-prod.boyscardinalhair.workers.dev/5068/index.mpd?hdnts=exp%3D1798310820~hmac%3D91c27753cdf6781460a33073c95bd1581ed3831e114f38712707e6a245606849
 #EXTINF:-1 tvg-name="ALWAN SPORT 2" tvg-logo="https://i.ibb.co/N6zLf9N2/1761851652531-1.jpg",ALWAN SPORT 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5069/index.mpd?hdnts=exp%3D1798276118~hmac%3D640dde82bd36987762a9264e28e043df880939ef0c5e9f412fa16ca7ff86590c
+https://reezn-live-prod.boyscardinalhair.workers.dev/5069/index.mpd?hdnts=exp%3D1798310821~hmac%3D57d30e7886fd26086cdd84c4ea6ba7ddf0b1956240b2dcc051159e4e649e29b1
 #EXTINF:-1 tvg-name="ALWAN SPORT 3" tvg-logo="https://i.ibb.co/N6zLf9N2/1761851652531-1.jpg",ALWAN SPORT 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5070/index.mpd?hdnts=exp%3D1798276119~hmac%3Dc86521207267f33f1390237acb702f2fa26f427b5c45e6279be6f548e248c83a
+https://reezn-live-prod.boyscardinalhair.workers.dev/5070/index.mpd?hdnts=exp%3D1798310823~hmac%3D1b8492fa1ff8f4d4dbbf36ec60468e065c39628a57e48bcc1c33faa60abef2f3
 #EXTINF:-1 tvg-name="ALWAN SPORT 4" tvg-logo="https://i.ibb.co/N6zLf9N2/1761851652531-1.jpg",ALWAN SPORT 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5071/index.mpd?hdnts=exp%3D1798276120~hmac%3D46c02f42e48f704d34e86b31c09e204e9c6d716bef96f10cd842214ea8652c14
+https://reezn-live-prod.boyscardinalhair.workers.dev/5071/index.mpd?hdnts=exp%3D1798310825~hmac%3D8d34a1236b0c6524ddd817f5879761578b9e76966535d27d1ee01fc042934885
 #EXTINF:-1 tvg-name="ALWAN SPORT 5" tvg-logo="https://i.ibb.co/N6zLf9N2/1761851652531-1.jpg",ALWAN SPORT 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5072/index.mpd?hdnts=exp%3D1798276121~hmac%3D053e1fe98ab8871936059fdfbfda6d150c91183651a652509df4c621b955ae32
+https://reezn-live-prod.boyscardinalhair.workers.dev/5072/index.mpd?hdnts=exp%3D1798310826~hmac%3D9b3ed4a32a9e06ed41bc57cb411ef752be4a61869247e7e82685ab1b9c015fd3
 #EXTINF:-1 tvg-name="ALWAN SPORT 6" tvg-logo="https://i.ibb.co/N6zLf9N2/1761851652531-1.jpg",ALWAN SPORT 6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5073/index.mpd?hdnts=exp%3D1798276123~hmac%3D4d77436c4fa43804ca60d1855925c7cf13a0f78f52ceeea1e97ba4e53e72d9c4
+https://reezn-live-prod.boyscardinalhair.workers.dev/5073/index.mpd?hdnts=exp%3D1798310827~hmac%3D42d1ef8e6344e88477d5988dda928319c73da61f6c0107deb01df52ef93832cf
 #EXTINF:-1 tvg-name="ALWAN SPORT 7" tvg-logo="https://i.ibb.co/Z9j8xcc/1746540952466.png",ALWAN SPORT 7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5074/index.mpd?hdnts=exp%3D1798276124~hmac%3D983ece945da61b88d41c5553a010b888797186646c052df408296e61af025cf6
+https://reezn-live-prod.boyscardinalhair.workers.dev/5074/index.mpd?hdnts=exp%3D1798310829~hmac%3D41341ecea46dc132c44831102560f068698dbfd3ef01f3117382bc453b193cf5
 #EXTINF:-1 tvg-name="ALWAN SPORT 8" tvg-logo="https://i.ibb.co/Z9j8xcc/1746540952466.png",ALWAN SPORT 8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5101/index.mpd?hdnts=exp%3D1798276125~hmac%3D644c13029092b5561c117fa3a56d50408c8352feb582dd371875b22fb7fab74a
+https://reezn-live-prod.boyscardinalhair.workers.dev/5101/index.mpd?hdnts=exp%3D1798310830~hmac%3D3af892028692af0cd8caf0a853cf8cef5e1df7138d9f91e49b5d14b404bd0d1c
 #EXTINF:-1 tvg-name="ALWAN SPORT 9" tvg-logo="https://i.ibb.co/Z9j8xcc/1746540952466.png",ALWAN SPORT 9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://reezn-live-prod.boyscardinalhair.workers.dev/5102/index.mpd?hdnts=exp%3D1798276126~hmac%3D7b686373f6b595cb90bb1701519718e56d5ead3145c7ef3d17387b8de827e2dc
+https://reezn-live-prod.boyscardinalhair.workers.dev/5102/index.mpd?hdnts=exp%3D1798310831~hmac%3Dfc159087830e08a47466124ccc1d223b56c99b56b308e2a211ef0ec76f818928
